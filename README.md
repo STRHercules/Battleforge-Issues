@@ -22,7 +22,9 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 [![Match size](https://img.shields.io/badge/MATCH%20SIZE-8%20SEATS-526d4b?style=flat-square)](#playing-online)
 [![Open issues](https://img.shields.io/github/issues/STRHercules/Battleforge-Issues?style=flat-square&label=OPEN%20ISSUES&color=ad8244)](https://github.com/STRHercules/Battleforge-Issues/issues)
 
-[Report a bug](#reporting-bugs) • [About](#about-battleforge) • [Gameplay](#gameplay) • [Install](#installing-battleforge) • [Online](#playing-online) • [Controls](#controls) • [Troubleshooting](#troubleshooting) • [Roadmap](#roadmap)
+[![Join the Discord](https://img.shields.io/badge/JOIN%20THE%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RsDJZqdWdf)
+
+[Discord](#community) • [Report a bug](#reporting-bugs) • [About](#about-battleforge) • [Gameplay](#gameplay) • [Install](#installing-battleforge) • [Online](#playing-online) • [Controls](#controls) • [Troubleshooting](#troubleshooting) • [Roadmap](#roadmap)
 
 </div>
 
@@ -32,6 +34,7 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 > **This repository is Battleforge's public issue tracker.** It contains no source code.
 > Use it to [report bugs](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 > and [suggest features](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=feature_request.yml).
+> For chat, discussion and devlogs, join the **[official Discord](https://discord.gg/RsDJZqdWdf)**.
 
 ## About Battleforge
 
@@ -155,7 +158,7 @@ Model, animation and spell fidelity are still being improved during the alpha.
 
 ### Install
 
-1. Download **`Battleforge-<version>-Setup.exe`** from the official link shared by the developer.
+1. Download **`Battleforge-<version>-Setup.exe`** from the official link shared by the developer or posted on the [Discord](https://discord.gg/RsDJZqdWdf).
 2. Run it. By default Battleforge installs for your user account only, so no administrator rights are needed.
 3. When asked, choose your WoW 3.3.5a **Data** folder (or the client folder that contains it), or continue without game data.
 4. Launch Battleforge from the Start menu or the desktop shortcut.
@@ -268,7 +271,7 @@ then restart Battleforge. It must be a **3.3.5a** client: the folder needs both
 
 - Make sure you have the latest Battleforge version; older versions can't join.
 - Check your internet connection, and check that a firewall or antivirus isn't blocking `battleforge-app.exe`.
-- The alpha servers are sometimes down for updates. Try again later, and check open issues for outage reports.
+- The alpha servers are sometimes down for updates. Try again later, and check the [Discord](https://discord.gg/RsDJZqdWdf) for maintenance and outage announcements.
 - Still stuck? [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml) with the exact error text.
 
 </details>
@@ -293,7 +296,22 @@ your GPU model.
 
 </details>
 
+## Community
+
+Join the **[official Battleforge Discord](https://discord.gg/RsDJZqdWdf)** to:
+
+- chat with other commanders and find people to play with,
+- discuss strategy, compositions and balance,
+- follow **devlogs**, patch notes and new version announcements,
+- report bugs and share suggestions,
+- hear about server maintenance and outages first.
+
+Quick questions and discussion fit best on Discord. Reproducible bugs and
+detailed feature requests are easiest to track here as issues.
+
 ## Reporting bugs
+
+You can report bugs on the [Discord](https://discord.gg/RsDJZqdWdf) or here on GitHub. GitHub issues are easiest to track for bugs you can reproduce.
 
 1. **Search** [existing issues](https://github.com/STRHercules/Battleforge-Issues/issues?q=is%3Aissue) first. If yours is already there, add a 👍 or your details instead of opening a duplicate.
 2. **Open a [bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)** and include:
@@ -352,6 +370,6 @@ by Onixaz and its contributors, based on the original
 
 **Build your army. Master the forge. Rule the battlefield.**
 
-[Back to top](#top)
+[Join the Discord](https://discord.gg/RsDJZqdWdf) • [Back to top](#top)
 
 </div>
