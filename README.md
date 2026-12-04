@@ -1,9 +1,7 @@
 <a name="top"></a>
 <div align="center">
 
-# ⚔️ Battleforge
-
-### Recruit. Forge. Conquer.
+<img src="assets/banner.webp" alt="Battleforge: Recruit. Forge. Conquer." width="100%">
 
 **A tactical auto-battler set in the world of Warcraft: Wrath of the Lich King.**
 
