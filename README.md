@@ -8,6 +8,12 @@
 Draft champions, build synergies, forge equipment and position your warband -
 then watch it fight. Eight commanders enter; one leaves victorious.
 
+<a href="https://youtu.be/pU72V3gZen4">
+  <img src="https://img.youtube.com/vi/pU72V3gZen4/hqdefault.jpg" alt="Watch the Battleforge video on YouTube" width="640">
+</a>
+
+**[▶ Watch on YouTube](https://youtu.be/pU72V3gZen4)**
+
 [![Status: Alpha](https://img.shields.io/badge/STATUS-ALPHA-d4a64e?style=for-the-badge)](#alpha-status)
 [![Version 0.1.19](https://img.shields.io/badge/VERSION-0.1.19-397da8?style=for-the-badge)](#installing-battleforge)
 [![Windows x64](https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-232326?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
