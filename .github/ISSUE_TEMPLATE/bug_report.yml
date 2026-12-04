@@ -1,0 +1,62 @@
+name: Bug report
+description: Something is broken or behaves unexpectedly.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Battleforge version
+      description: Shown bottom-left of the main menu.
+      placeholder: "0.1.18"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install it?
+      options:
+        - Installer (Setup.exe)
+        - Zip
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: data
+    attributes:
+      label: WotLK game data
+      description: The bottom-left of the main menu says whether 3.3.5a data is linked.
+      options:
+        - Linked
+        - Not linked (prototype visuals)
+        - Not sure
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did it happen?
+      multiple: true
+      options:
+        - Installer
+        - Main menu / Options
+        - Single Player
+        - Multiplayer / Quick Play
+        - Account / sign-in
+        - Other
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what happened instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Options > Game Data
+        2. ...
+  - type: input
+    id: os
+    attributes:
+      label: Windows version and GPU
+      placeholder: "Windows 11, RTX 3070"
