@@ -22,17 +22,18 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 [![Match size](https://img.shields.io/badge/MATCH%20SIZE-8%20SEATS-526d4b?style=flat-square)](#playing-online)
 [![Open issues](https://img.shields.io/github/issues/STRHercules/Battleforge-Issues?style=flat-square&label=OPEN%20ISSUES&color=ad8244)](https://github.com/STRHercules/Battleforge-Issues/issues)
 
+[![Download the latest release](https://img.shields.io/github/v/release/STRHercules/Battleforge-Issues?style=for-the-badge&label=DOWNLOAD&color=d4a64e&logo=windows&logoColor=white)](https://github.com/STRHercules/Battleforge-Issues/releases/latest)
 [![Join the Discord](https://img.shields.io/badge/JOIN%20THE%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RsDJZqdWdf)
 
-[Discord](#community) • [Report a bug](#reporting-bugs) • [About](#about-battleforge) • [Gameplay](#gameplay) • [Install](#installing-battleforge) • [Online](#playing-online) • [Controls](#controls) • [Troubleshooting](#troubleshooting) • [Roadmap](#roadmap)
+[Download](https://github.com/STRHercules/Battleforge-Issues/releases/latest) • [Discord](#community) • [Report a bug](#reporting-bugs) • [About](#about-battleforge) • [Gameplay](#gameplay) • [Install](#installing-battleforge) • [Online](#playing-online) • [Controls](#controls) • [Troubleshooting](#troubleshooting) • [Roadmap](#roadmap)
 
 </div>
 
 ---
 
 > [!NOTE]
-> **This repository is Battleforge's public issue tracker.** It contains no source code.
-> Use it to [report bugs](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
+> **This repository is Battleforge's official home for downloads and issue tracking.** It contains no source code.
+> Download the game from **[Releases](https://github.com/STRHercules/Battleforge-Issues/releases/latest)**, and use the issue tracker to [report bugs](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 > and [suggest features](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=feature_request.yml).
 > For chat, discussion and devlogs, join the **[official Discord](https://discord.gg/RsDJZqdWdf)**.
 
@@ -158,17 +159,20 @@ Model, animation and spell fidelity are still being improved during the alpha.
 
 ### Install
 
-1. Download **`Battleforge-<version>-Setup.exe`** from the official link shared by the developer or posted on the [Discord](https://discord.gg/RsDJZqdWdf).
+1. Open the **[latest release](https://github.com/STRHercules/Battleforge-Issues/releases/latest)** and, under **Assets**, download **`Battleforge-<version>-Setup.exe`**.
 2. Run it. By default Battleforge installs for your user account only, so no administrator rights are needed.
 3. When asked, choose your WoW 3.3.5a **Data** folder (or the client folder that contains it), or continue without game data.
 4. Launch Battleforge from the Start menu or the desktop shortcut.
 
-A portable `.zip` is also available: extract it **outside** your WoW folder and run `battleforge-app.exe`.
+Each release also includes a portable **`Battleforge-<version>-windows-x64.zip`**: extract it **outside** your WoW folder and run `battleforge-app.exe`. Release notes list what changed in each version.
+
+[GitHub Releases](https://github.com/STRHercules/Battleforge-Issues/releases) is the **only official download source**. Builds posted anywhere else may be outdated or modified.
 
 > [!IMPORTANT]
 > The installer is not code-signed yet, so your browser or Windows may warn about it.
 > In the browser, choose **Keep**. If Windows shows *"Windows protected your PC"*, click
-> **More info → Run anyway**. Only do this for files from the official download link.
+> **More info → Run anyway**. Only do this for files downloaded from this repository's
+> [Releases](https://github.com/STRHercules/Battleforge-Issues/releases) page.
 
 ### Linking your WoW data later
 
@@ -181,7 +185,7 @@ You can choose the `Data` folder or the client folder above it. The path saves a
 
 ### Updating and uninstalling
 
-Run the newer installer over your existing install. Your Data folder, settings and progress are kept. Uninstall from **Windows Settings → Apps → Battleforge**. Your settings live in `%APPDATA%\Battleforge`.
+New versions are published on [Releases](https://github.com/STRHercules/Battleforge-Issues/releases) and announced on the [Discord](https://discord.gg/RsDJZqdWdf). To be notified on GitHub, click **Watch → Custom → Releases** at the top of this repository. Download the newer installer and run it over your existing install. Your Data folder, settings and progress are kept. Uninstall from **Windows Settings → Apps → Battleforge**. Your settings live in `%APPDATA%\Battleforge`.
 
 ## Playing online
 
@@ -201,7 +205,7 @@ any WoW server. The server decides all match results, purchases and randomness.
 
 On the Quick Play page, the mode button cycles between Quick Play, Skill-Based and
 Ranked. Empty seats are filled by AI rivals. Everyone in a match needs the **same
-Battleforge version**, so update when a new version is announced.
+Battleforge version**, so update from [Releases](https://github.com/STRHercules/Battleforge-Issues/releases/latest) when a new version is out.
 
 <details>
 <summary><strong>Ranked divisions</strong></summary>
