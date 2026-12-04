@@ -15,7 +15,7 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 **[▶ Watch on YouTube](https://youtu.be/pU72V3gZen4)**
 
 [![Status: Alpha](https://img.shields.io/badge/STATUS-ALPHA-d4a64e?style=for-the-badge)](#alpha-status)
-[![Version 0.1.19](https://img.shields.io/badge/VERSION-0.1.19-397da8?style=for-the-badge)](#installing-battleforge)
+[![Version 0.1.21](https://img.shields.io/badge/VERSION-0.1.21-397da8?style=for-the-badge)](PATCH_NOTES.md)
 [![Windows x64](https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-232326?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![WotLK](https://img.shields.io/badge/WOTLK-3.3.5a%20%7C%2012340-397da8?style=for-the-badge)](#warcraft-presentation)
 
@@ -29,7 +29,7 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 [![Download the latest release](https://img.shields.io/github/v/release/STRHercules/Battleforge-Issues?style=for-the-badge&label=DOWNLOAD&color=d4a64e&logo=windows&logoColor=white)](https://github.com/STRHercules/Battleforge-Issues/releases/latest)
 [![Join the Discord](https://img.shields.io/badge/JOIN%20THE%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/RsDJZqdWdf)
 
-[Download](https://github.com/STRHercules/Battleforge-Issues/releases/latest) • [Discord](#community) • [Report a bug](#reporting-bugs) • [About](#about-battleforge) • [Gameplay](#gameplay) • [Install](#installing-battleforge) • [Online](#playing-online) • [Controls](#controls) • [Troubleshooting](#troubleshooting) • [Roadmap](#roadmap)
+[Download](https://github.com/STRHercules/Battleforge-Issues/releases/latest) • [Patch notes](PATCH_NOTES.md) • [Discord](#community) • [Report a bug](#reporting-bugs) • [About](#about-battleforge) • [Gameplay](#gameplay) • [Install](#installing-battleforge) • [Online](#playing-online) • [Controls](#controls) • [Troubleshooting](#troubleshooting) • [Roadmap](#roadmap)
 
 </div>
 
@@ -40,6 +40,7 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 > Download the game from **[Releases](https://github.com/STRHercules/Battleforge-Issues/releases/latest)**, and use the issue tracker to [report bugs](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 > and [suggest features](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=feature_request.yml).
 > For chat, discussion and devlogs, join the **[official Discord](https://discord.gg/RsDJZqdWdf)**.
+> See what changed in every version in the **[patch notes](PATCH_NOTES.md)**.
 
 ## About Battleforge
 
@@ -128,7 +129,9 @@ Everyone in the lobby gets the same augment tier, so the rarity of choices stays
 Fight Warcraft-inspired encounters in the Scourge Crypt, Scholomance and
 Naxxramas: Construct Wing. Slain monsters drop loot orbs containing gold,
 components or champions. The opening carousel and later shared drafts offer
-champions paired with item components, and players with lower health pick first.
+champions paired with item components, and every commander's Hero walks the same carousel.
+The opening carousel starts with a 5-second countdown to scout the offers, then everyone
+runs for a pick at once. Later carousels go in turns, and players with lower health pick first.
 
 ### Progression
 
@@ -163,12 +166,12 @@ Model, animation and spell fidelity are still being improved during the alpha.
 
 ### Install
 
-1. Open the **[latest release](https://github.com/STRHercules/Battleforge-Issues/releases/latest)** and, under **Assets**, download **`Battleforge-<version>-Setup.exe`**.
-2. Run it. By default Battleforge installs for your user account only, so no administrator rights are needed.
+1. Open the **[latest release](https://github.com/STRHercules/Battleforge-Issues/releases/latest)** and, under **Assets**, download **`Battleforge-<version>-Setup.exe.zip`**.
+2. Extract it and run **`Battleforge-<version>-Setup.exe`**. By default Battleforge installs for your user account only, so no administrator rights are needed.
 3. When asked, choose your WoW 3.3.5a **Data** folder (or the client folder that contains it), or continue without game data.
 4. Launch Battleforge from the Start menu or the desktop shortcut.
 
-Each release also includes a portable **`Battleforge-<version>-windows-x64.zip`**: extract it **outside** your WoW folder and run `battleforge-app.exe`. Release notes list what changed in each version.
+Each release also lists the files' SHA-256 checksums. See what changed in each version in the **[patch notes](PATCH_NOTES.md)**.
 
 [GitHub Releases](https://github.com/STRHercules/Battleforge-Issues/releases) is the **only official download source**. Builds posted anywhere else may be outdated or modified.
 
@@ -189,7 +192,9 @@ You can choose the `Data` folder or the client folder above it. The path saves a
 
 ### Updating and uninstalling
 
-New versions are published on [Releases](https://github.com/STRHercules/Battleforge-Issues/releases) and announced on the [Discord](https://discord.gg/RsDJZqdWdf). To be notified on GitHub, click **Watch → Custom → Releases** at the top of this repository. Download the newer installer and run it over your existing install. Your Data folder, settings and progress are kept. Uninstall from **Windows Settings → Apps → Battleforge**. Your settings live in `%APPDATA%\Battleforge`.
+From **0.1.21**, Battleforge updates itself: when a new version is out, an **Update to x.y.z** button appears at the top right of the main menu. Click it and Battleforge downloads the update, checks it, installs it over your current copy and restarts. Your Data folder, settings and progress are kept. On older versions, download the newer installer from [Releases](https://github.com/STRHercules/Battleforge-Issues/releases) and run it over your existing install.
+
+New versions are announced on the [Discord](https://discord.gg/RsDJZqdWdf) and listed in the [patch notes](PATCH_NOTES.md). To be notified on GitHub, click **Watch → Custom → Releases** at the top of this repository. Uninstall from **Windows Settings → Apps → Battleforge**. Your settings live in `%APPDATA%\Battleforge`.
 
 ## Playing online
 
@@ -281,6 +286,16 @@ then restart Battleforge. It must be a **3.3.5a** client: the folder needs both
 - Check your internet connection, and check that a firewall or antivirus isn't blocking `battleforge-app.exe`.
 - The alpha servers are sometimes down for updates. Try again later, and check the [Discord](https://discord.gg/RsDJZqdWdf) for maintenance and outage announcements.
 - Still stuck? [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml) with the exact error text.
+
+</details>
+
+<details>
+<summary><strong>I forgot my password</strong></summary>
+
+On the Welcome screen choose **Forgot password**, then either:
+
+- type your username and click **Email me a code**. Enter the code from the email and a new password, then click **Reset password**. Codes work once and last 24 hours; or
+- if your account is linked to Discord, type a new password twice and click **Reset with Discord**, then approve the request in Discord.
 
 </details>
 
