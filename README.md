@@ -5,7 +5,7 @@
 
 **A tactical auto-battler set in the world of Warcraft: Wrath of the Lich King.**
 
-Draft champions, build synergies, forge equipment and position your warband —
+Draft champions, build synergies, forge equipment and position your warband -
 then watch it fight. Eight commanders enter; one leaves victorious.
 
 [![Status: Alpha](https://img.shields.io/badge/STATUS-ALPHA-d4a64e?style=for-the-badge)](#alpha-status)
