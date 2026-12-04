@@ -11,7 +11,7 @@ Draft champions, build synergies, forge equipment and position your warband —
 then watch it fight. Eight commanders enter; one leaves victorious.
 
 [![Status: Alpha](https://img.shields.io/badge/STATUS-ALPHA-d4a64e?style=for-the-badge)](#alpha-status)
-[![Version 0.1.18](https://img.shields.io/badge/VERSION-0.1.18-397da8?style=for-the-badge)](#installing-battleforge)
+[![Version 0.1.19](https://img.shields.io/badge/VERSION-0.1.19-397da8?style=for-the-badge)](#installing-battleforge)
 [![Windows x64](https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-232326?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![WotLK](https://img.shields.io/badge/WOTLK-3.3.5a%20%7C%2012340-397da8?style=for-the-badge)](#warcraft-presentation)
 
