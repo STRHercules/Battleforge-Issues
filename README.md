@@ -15,7 +15,7 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 **[▶ Watch on YouTube](https://youtu.be/pU72V3gZen4)**
 
 [![Status: Alpha](https://img.shields.io/badge/STATUS-ALPHA-d4a64e?style=for-the-badge)](#alpha-status)
-[![Version 0.1.23](https://img.shields.io/badge/VERSION-0.1.23-397da8?style=for-the-badge)](PATCH_NOTES.md)
+[![Version 0.1.24](https://img.shields.io/badge/VERSION-0.1.24-397da8?style=for-the-badge)](PATCH_NOTES.md)
 [![Windows x64](https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-232326?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![WotLK](https://img.shields.io/badge/WOTLK-3.3.5a%20%7C%2012340-397da8?style=for-the-badge)](#warcraft-presentation)
 
@@ -52,10 +52,8 @@ it fight automatically on the battlefields of Azeroth.
 
 Battleforge is a **standalone game**, not a WoW addon, custom map, private-server
 module or replacement client. You do **not** need a WoW account, a running WoW
-client or a private server. If you own a World of Warcraft 3.3.5a installation,
-Battleforge reads its models, terrain and spell art to bring matches to life, and
-never modifies that installation. Without it, the game still runs with prototype
-visuals.
+client or a private server. The Warcraft models, terrain and spell art it uses come
+with the game.
 
 ## Gameplay
 
@@ -184,14 +182,9 @@ Each release also lists the files' SHA-256 checksums. See what changed in each v
 > **More info → Run anyway**. Only do this for files downloaded from this repository's
 > [Releases](https://github.com/STRHercules/Battleforge-Issues/releases) page.
 
-### Linking your WoW data later
+### Classic or Esteria visuals
 
-Open **Options → Game Data** and either:
-
-- click **Browse...** and pick the folder, or
-- click the text field and **paste** a path with **Ctrl+V** (quotes from Explorer's *Copy as path* are fine).
-
-You can choose the `Data` folder or the client folder above it. The path saves as soon as it is valid. **Restart Battleforge** to load the new data. When it worked, the bottom-left of the main menu shows *WotLK 3.3.5a data linked*.
+Open **Options → Game Data** and choose **Classic** for stock Wrath of the Lich King visuals or **Esteria** for HD Heroes and gear, then restart Battleforge. Each mode remembers its own Hero appearance.
 
 ### Updating and uninstalling
 
@@ -274,15 +267,6 @@ Camera sensitivity and pitch inversion are in **Options → Controls**.
 ## Troubleshooting
 
 <details>
-<summary><strong>The game shows "No WotLK data" or prototype visuals</strong></summary>
-
-Open **Options → Game Data**, pick your client's `Data` folder with **Browse...**,
-then restart Battleforge. It must be a **3.3.5a** client: the folder needs both
-`common.MPQ` and `lichking.MPQ`. Classic, TBC and modern clients won't work.
-
-</details>
-
-<details>
 <summary><strong>"Sign-in failed" or I can't connect online</strong></summary>
 
 - Make sure you have the latest Battleforge version; older versions can't join.
@@ -342,7 +326,7 @@ You can report bugs on the [Discord](https://discord.gg/RsDJZqdWdf) or here on G
 1. **Search** [existing issues](https://github.com/STRHercules/Battleforge-Issues/issues?q=is%3Aissue) first. If yours is already there, add a 👍 or your details instead of opening a duplicate.
 2. **Open a [bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)** and include:
    - your **Battleforge version** (bottom-left of the main menu),
-   - whether WoW data is linked,
+   - whether you use **Classic** or **Esteria** visuals (Options → Game Data),
    - what you did, what you expected and what happened,
    - **screenshots** or a short video if you can.
 3. **Ideas** go in a [feature request](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=feature_request.yml).

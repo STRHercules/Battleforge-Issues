@@ -5,11 +5,25 @@ Every Battleforge release, newest first. Downloads are on
 [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 and include your version (shown bottom-left of the main menu).
 
+- [0.1.24](#0124) · December 7, 2026
 - [0.1.23](#0123) · December 7, 2026
 - [0.1.22](#0122) · December 6, 2026
 - [0.1.21](#0121) · December 4, 2026
 - [0.1.20](#0120) · not released separately; included in 0.1.21
 - [0.1.19](#0119) · December 4, 2026
+
+---
+
+## 0.1.24
+
+*December 7, 2026 · Alpha*
+
+### Main menu
+- The main menu no longer shows a **Game Data** tile or a *WotLK data linked* line. The game data has been
+  included since 0.1.22, so there's nothing to link.
+
+### Good to know
+- The launcher installs 0.1.24 the next time you open it. 0.1.24 plays online with 0.1.22 and 0.1.23.
 
 ---
 
