@@ -15,12 +15,12 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 **[▶ Watch on YouTube](https://youtu.be/pU72V3gZen4)**
 
 [![Status: Alpha](https://img.shields.io/badge/STATUS-ALPHA-d4a64e?style=for-the-badge)](#alpha-status)
-[![Version 0.1.21](https://img.shields.io/badge/VERSION-0.1.21-397da8?style=for-the-badge)](PATCH_NOTES.md)
+[![Version 0.1.23](https://img.shields.io/badge/VERSION-0.1.23-397da8?style=for-the-badge)](PATCH_NOTES.md)
 [![Windows x64](https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-232326?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![WotLK](https://img.shields.io/badge/WOTLK-3.3.5a%20%7C%2012340-397da8?style=for-the-badge)](#warcraft-presentation)
 
-[![Champions](https://img.shields.io/badge/CHAMPIONS-50-7852ac?style=flat-square)](#champions-and-synergies)
-[![Traits](https://img.shields.io/badge/TRAITS-12-397da8?style=flat-square)](#champions-and-synergies)
+[![Champions](https://img.shields.io/badge/CHAMPIONS-85-7852ac?style=flat-square)](#champions-and-synergies)
+[![Traits](https://img.shields.io/badge/TRAITS-16-397da8?style=flat-square)](#champions-and-synergies)
 [![Items](https://img.shields.io/badge/ITEMS-35-b88a35?style=flat-square)](#the-armory)
 [![Augments](https://img.shields.io/badge/AUGMENTS-21-8c56c4?style=flat-square)](#augments)
 [![Match size](https://img.shields.io/badge/MATCH%20SIZE-8%20SEATS-526d4b?style=flat-square)](#playing-online)
@@ -161,15 +161,18 @@ Model, animation and spell fidelity are still being improved during the alpha.
 | :--- | :--- |
 | **Operating system** | Windows 10 or 11, 64-bit |
 | **Graphics** | A DirectX 12 or Vulkan capable GPU with current drivers |
-| **Game data (optional)** | A World of Warcraft **3.3.5a (build 12340)** client for Warcraft visuals. Its `Data` folder contains `common.MPQ` and `lichking.MPQ`. |
-| **Online play** | A Battleforge account (created in-game) and an internet connection |
+| **Disk space** | About 7 GB; the game data is included |
+| **Online play** | A launcher account and an internet connection |
 
 ### Install
 
-1. Open the **[latest release](https://github.com/STRHercules/Battleforge-Issues/releases/latest)** and, under **Assets**, download **`Battleforge-<version>-Setup.exe.zip`**.
-2. Extract it and run **`Battleforge-<version>-Setup.exe`**. By default Battleforge installs for your user account only, so no administrator rights are needed.
-3. When asked, choose your WoW 3.3.5a **Data** folder (or the client folder that contains it), or continue without game data.
-4. Launch Battleforge from the Start menu or the desktop shortcut.
+Battleforge is installed and updated by the **Esteria × Battleforge Launcher**.
+
+1. Open the **[latest release](https://github.com/STRHercules/Battleforge-Issues/releases/latest)** and, under **Assets**, download **`Esteria-Battleforge-Launcher-<version>-Installer.exe`**.
+2. Run it, then open **Esteria Launcher** from the Start menu.
+3. Click **Create account**. The same account works for the launcher, Battleforge and World of Warcraft: Esteria.
+4. Click **All Games** at the top left and choose **Battleforge**, then click **Install** and choose a folder.
+5. When the download finishes, click **Play**. Battleforge signs you in with your launcher account.
 
 Each release also lists the files' SHA-256 checksums. See what changed in each version in the **[patch notes](PATCH_NOTES.md)**.
 
@@ -192,9 +195,9 @@ You can choose the `Data` folder or the client folder above it. The path saves a
 
 ### Updating and uninstalling
 
-From **0.1.21**, Battleforge updates itself: when a new version is out, an **Update to x.y.z** button appears at the top right of the main menu. Click it and Battleforge downloads the update, checks it, installs it over your current copy and restarts. Your Data folder, settings and progress are kept. On older versions, download the newer installer from [Releases](https://github.com/STRHercules/Battleforge-Issues/releases) and run it over your existing install.
+The launcher keeps Battleforge up to date: it checks for a new version each time you open it, and updates itself the same way. Battleforge's own **Update** button is no longer used. Installed Battleforge before the launcher? Install it again through the launcher; accounts made in Battleforge before aren't linked to your launcher account.
 
-New versions are announced on the [Discord](https://discord.gg/RsDJZqdWdf) and listed in the [patch notes](PATCH_NOTES.md). To be notified on GitHub, click **Watch → Custom → Releases** at the top of this repository. Uninstall from **Windows Settings → Apps → Battleforge**. Your settings live in `%APPDATA%\Battleforge`.
+New versions are announced on the [Discord](https://discord.gg/RsDJZqdWdf) and listed in the [patch notes](PATCH_NOTES.md). To be notified on GitHub, click **Watch → Custom → Releases** at the top of this repository. To uninstall, remove **Esteria Launcher** in **Windows Settings → Apps** and delete the Battleforge folder you installed into. Your settings live in `%APPDATA%\Battleforge`.
 
 ## Playing online
 

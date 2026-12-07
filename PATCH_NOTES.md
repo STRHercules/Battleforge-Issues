@@ -5,9 +5,66 @@ Every Battleforge release, newest first. Downloads are on
 [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 and include your version (shown bottom-left of the main menu).
 
+- [0.1.23](#0123) · December 7, 2026
+- [0.1.22](#0122) · December 6, 2026
 - [0.1.21](#0121) · December 4, 2026
 - [0.1.20](#0120) · not released separately; included in 0.1.21
 - [0.1.19](#0119) · December 4, 2026
+
+---
+
+## 0.1.23
+
+*December 7, 2026 · Alpha*
+
+> [!IMPORTANT]
+> Battleforge now comes through the **Esteria × Battleforge Launcher**. Download it from
+> [Releases](https://github.com/STRHercules/Battleforge-Issues/releases/latest), create one account, and the launcher
+> installs Battleforge, keeps it up to date and signs you in.
+
+### The launcher
+- **One account** for the launcher, Battleforge and World of Warcraft: Esteria. Create it in the launcher.
+- **Install and update from the launcher.** Click **All Games → Battleforge**, then **Install**. The download is
+  about 7 GB and includes the game data; no WoW installation is needed.
+- **Signed in automatically.** Click **Play** and Battleforge signs you in with your launcher account.
+- **News, patch notes and friends** for Battleforge on the launcher's home page.
+
+### Good to know
+- The first time you play from the launcher, Battleforge creates a new account with your launcher name, adding a
+  number if that name is taken. Accounts you made in Battleforge before aren't linked to it.
+- 0.1.23 plays online with 0.1.22; nothing else changes in matches.
+
+---
+
+## 0.1.22
+
+*December 6, 2026 · Alpha*
+
+> [!IMPORTANT]
+> Multiplayer hosts and players need 0.1.22 or newer; older versions can't join its matches. Coming from 0.1.21,
+> use the full installer (or the launcher) rather than the in-game updater.
+
+### Champions, traits and shop
+- **35 new champions**, bringing the roster to 85. Recruit Arthas, Sylvanas Windrunner, Anub'arak and High
+  Inquisitor Whitemane alongside Warcraft creatures like Core Hounds, Naga Sirens and Mountain Giants.
+- **33 champion abilities** and more distinct signature moves. Footmen brace with Defend, Paladins get a brief
+  Divine Shield, Abominations pull enemies with Meat Hook, and Shamans' Chain Lightning jumps between targets.
+- **Four new traits:** Argent Crusade, Ebon Blade, Scarlet Crusade and Troll Warband.
+- **Shop odds updated.** The larger roster no longer changes the intended mix of champion costs when the pool is
+  full. Champions you're competing for still become harder to find as copies are bought.
+
+### Heroes and progression
+- **More Hero races:** HD races and more appearance options, including Vulpera, Centaur and both Dracthyr forms.
+  Armor fits and displays better on imported Heroes; some race and armor combinations are still being refined.
+- **Ranked seasons, podium rewards, achievements and guilds** give you more to play for between matches. Earn
+  titles and cosmetics, show off your collection, and chat with your guild.
+
+### Installation
+- The full Windows installer includes the game data, so no separate WoW installation or Data folder is needed.
+  Keep the Setup EXE and all its BIN files together before running it.
+- Choose **Classic** for stock Wrath of the Lich King visuals or **Esteria** for HD Heroes and gear under
+  **Options → Game Data**, then restart. Each mode remembers its own Hero appearance. Combat spell effects keep
+  their Classic look in both modes.
 
 ---
 
