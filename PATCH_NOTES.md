@@ -5,7 +5,7 @@ Every Battleforge release, newest first. Downloads are on
 [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 and include your version (shown bottom-left of the main menu).
 
-- [0.1.24](#0124) · December 7, 2026
+- [0.1.24](#0124) · December 7, 2026 (launcher update December 9)
 - [0.1.23](#0123) · December 7, 2026
 - [0.1.22](#0122) · December 6, 2026
 - [0.1.21](#0121) · December 4, 2026
@@ -17,6 +17,40 @@ and include your version (shown bottom-left of the main menu).
 ## 0.1.24
 
 *December 7, 2026 · Alpha*
+
+> [!NOTE]
+> **Launcher update · December 9, 2026.** The launcher now installs an updated 0.1.24 build. The
+> version number is the same, and it plays online with everyone on 0.1.22–0.1.24.
+
+### Loot
+- Loot drops now land on the board as chests: **bronze** for gold, **silver** for items and **gold** for
+  champions. Walk your Hero over a chest, or let the round end, and it opens.
+
+### Champions and spells
+- 5-cost and origin champions have their own spells. Small origins have more members, and the Wild
+  trait has been retuned along with other balance changes.
+- New spell art for Flame Breath, Eye Beam and Burning Ground. The Engineer's turret is now a real cannon.
+- Shop, bench and drag portraits show the animated champion instead of a frozen pose. Dragging a champion
+  over the board carries its 3D model.
+- The Skeleton Archer draws its whole body, and the Naga is no longer framed by a long tail.
+  Elementals no longer show spare bracers.
+
+### Interface
+- **Interface scale** in Options is now a slider from 50% to 150%. If you never set it, the interface
+  fits your window.
+- Item crafting shows the recipe and a preview of the result, and asks before using up your components.
+- Notifications stack (up to three) and fade out. The victory and defeat banner has a new frame.
+- Hover the round bar to see this stage's and the next stage's rounds, and which challengers you might face.
+- Long champion names shrink to fit carousel and shop cards instead of being cut off.
+- The Mount button just says Mount/Dismount. The animation and Esteria toggles moved to Options.
+
+### Fixes
+- A Hero sent after a carousel champion no longer grabs a different one it runs through on the way.
+- Carousel champions face the way the ring carries them.
+
+### Collection
+- Jewelry has been retired from the collection. Any jewelry you owned is replaced with other gear, and the
+  achievement that awarded jewelry now gives something else.
 
 ### Main menu
 - The main menu no longer shows a **Game Data** tile or a *WotLK data linked* line. The game data has been
