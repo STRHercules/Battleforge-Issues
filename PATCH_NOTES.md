@@ -5,7 +5,7 @@ Every Battleforge release, newest first. Downloads are on
 [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 and include your version (shown bottom-left of the main menu).
 
-- [0.1.24](#0124) · December 7, 2026 (launcher update December 9)
+- [0.1.24](#0124) · December 9, 2026 (first released December 7)
 - [0.1.23](#0123) · December 7, 2026
 - [0.1.22](#0122) · December 6, 2026
 - [0.1.21](#0121) · December 4, 2026
@@ -16,11 +16,11 @@ and include your version (shown bottom-left of the main menu).
 
 ## 0.1.24
 
-*December 7, 2026 · Alpha*
+*December 9, 2026 · Alpha*
 
 > [!NOTE]
-> **Launcher update · December 9, 2026.** The launcher now installs an updated 0.1.24 build. The
-> version number is the same, and it plays online with everyone on 0.1.22–0.1.24.
+> **Launcher update.** 0.1.24 first came out on December 7; the launcher now installs an updated build.
+> The version number is the same, and it plays online with everyone on 0.1.22–0.1.24.
 
 ### Loot
 - Loot drops now land on the board as chests: **bronze** for gold, **silver** for items and **gold** for
