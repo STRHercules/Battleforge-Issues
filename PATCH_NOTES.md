@@ -5,12 +5,49 @@ Every Battleforge release, newest first. Downloads are on
 [Open a bug report](https://github.com/STRHercules/Battleforge-Issues/issues/new?template=bug_report.yml)
 and include your version (shown bottom-left of the main menu).
 
+- [0.1.25](#0125) · December 11, 2026
 - [0.1.24](#0124) · December 9, 2026 (first released December 7)
 - [0.1.23](#0123) · December 7, 2026
 - [0.1.22](#0122) · December 6, 2026
 - [0.1.21](#0121) · December 4, 2026
 - [0.1.20](#0120) · not released separately; included in 0.1.21
 - [0.1.19](#0119) · December 4, 2026
+
+---
+
+## 0.1.25
+
+*December 11, 2026 · Alpha*
+
+> [!IMPORTANT]
+> **Everyone needs 0.1.25 to play online.** The launcher installs it the next time you open it.
+> 0.1.25 can't join rooms with 0.1.24 or older.
+
+### Battle Orders
+- At stage **3-3** every commander is dealt a private hand of three **Battle Orders** and keeps one
+  for the rest of the match. There are 18 to find, like **Raise the Fallen**, **Hold the Line**,
+  **Death Grip**, **Smoke Bomb** and **Goblin Trade-In**.
+- **Combat** Orders are armed during planning and trigger on their own in your next fight against
+  another commander. **Planning** Orders, like a free shop refresh or 2 XP, take effect right away.
+- You pick until the 3-3 fight starts. Rivals can see whether you still hold an Order, but not which
+  one until it's spent. A spent Order leaves the screen.
+- Hover the round bar to see the Battle Orders round. Turn Orders off for Solo in **Options**, or
+  for a private room in its settings. Ranked plays without them.
+
+### Ring of Trials (multiplayer)
+- Knocked out? With two or more players in the room, you get **15 seconds** to enter the
+  **Ring of Trials** instead of leaving the match.
+- The first player out waits there for the next one. Once two are in, they duel **best of three**
+  on a temporary board: 25 gold, free rerolls, no items.
+- The winner returns at the next planning phase with their old board, bench and items, gold for
+  the rounds they missed, and the **lowest health of anyone still in** (at most 50), so a returner
+  never comes back ahead of the players who stayed. The loser takes the lower placement.
+- One chance per match, and nobody enters once three or fewer players remain. Bots never enter.
+  It's on by default; room leaders can turn it off in the private room settings.
+
+### Good to know
+- The round bar shows your Ring of Trials score and opponent while you're in a duel. While you
+  wait for an opponent, you can keep watching the match.
 
 ---
 
