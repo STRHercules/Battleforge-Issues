@@ -19,8 +19,8 @@ then watch it fight. Eight commanders enter; one leaves victorious.
 [![Windows x64](https://img.shields.io/badge/PLATFORM-WINDOWS%20x64-232326?style=for-the-badge&logo=windows&logoColor=white)](#requirements)
 [![WotLK](https://img.shields.io/badge/WOTLK-3.3.5a%20%7C%2012340-397da8?style=for-the-badge)](#warcraft-presentation)
 
-[![Champions](https://img.shields.io/badge/CHAMPIONS-85-7852ac?style=flat-square)](#champions-and-synergies)
-[![Traits](https://img.shields.io/badge/TRAITS-16-397da8?style=flat-square)](#champions-and-synergies)
+[![Champions](https://img.shields.io/badge/CHAMPIONS-107-7852ac?style=flat-square)](#champions-and-synergies)
+[![Traits](https://img.shields.io/badge/TRAITS-26-397da8?style=flat-square)](#champions-and-synergies)
 [![Items](https://img.shields.io/badge/ITEMS-35-b88a35?style=flat-square)](#the-armory)
 [![Augments](https://img.shields.io/badge/AUGMENTS-21-8c56c4?style=flat-square)](#augments)
 [![Match size](https://img.shields.io/badge/MATCH%20SIZE-8%20SEATS-526d4b?style=flat-square)](#playing-online)
@@ -78,18 +78,30 @@ adapting to what the shop offers decide the winner.
 
 ### Champions and synergies
 
-**50 recruitable champions · 5 cost tiers · 12 traits**
+**107 recruitable champions · 5 cost tiers · 26 traits**
 
-Build around recognizable Warcraft characters such as Thrall, Tirion Fordring,
-Kel'Thuzad and Cenarius, or assemble armies of footmen, grunts, murlocs,
-abominations, elementals and other creatures.
+Build around recognizable Warcraft characters such as Arthas, Sylvanas Windrunner,
+Thrall, Tirion Fordring, Ragnaros, Illidan and Onyxia, or assemble armies of footmen,
+grunts, murlocs, abominations, elementals and other creatures.
 
 | Trait | Combat identity |
 | :--- | :--- |
+| **Origins** | |
 | Alliance | Last-stand shields |
 | Horde | Growing attack damage |
 | Scourge | Healing reduction and spell vamp |
 | Wild | Retaliatory thorns |
+| Argent Crusade | Shields for neighboring allies; stun immunity at 4 |
+| Ebon Blade | Armor shred; healing reduction at 4 |
+| Scarlet Crusade | Last-stand shields |
+| Troll Warband | Accelerating attacks and finishing weakened enemies |
+| Burning Legion | Healing reduction and spell vamp |
+| Elemental | Mana refunds after casting |
+| Cenarion Circle | Retaliatory thorns and sustain |
+| Nerubian | Finishing weakened enemies |
+| Ironforge | Splash damage and damage reduction |
+| Dragonflight | Scorched hexes that burn enemies |
+| **Classes** | |
 | Guardian | Protection for nearby allies |
 | Caster | Mana refunds after casting |
 | Striker | Recurring critical attacks |
@@ -98,9 +110,15 @@ abominations, elementals and other creatures.
 | Ranger | Splash damage |
 | Mystic | Stun immunity and empowered post-cast attacks |
 | Berserker | Periodic stuns |
+| **Signature** | *One owner, always active while fielded* |
+| Lich King (Arthas) | Raises fallen enemies to fight for him |
+| Banshee Queen (Sylvanas) | Finishes off the wounded |
+| Firelord (Ragnaros) | Every cast leaves the target's hex burning |
+| Betrayer (Illidan) | Turns demon once wounded |
 
 Traits activate at breakpoints based on how many distinct champions of that trait
-you deploy. Each tier adds stats and signature combat effects.
+you deploy. Each tier adds stats and signature combat effects. Trait effects and
+numbers are provisional during the alpha.
 
 ### The Armory
 
@@ -122,11 +140,36 @@ across Silver, Gold and Prismatic tiers, with one free reroll per pick:
 
 Everyone in the lobby gets the same augment tier, so the rarity of choices stays fair.
 
+### Battle Orders
+
+At stage **3-3** every commander is dealt a private hand of three **Battle Orders**
+and keeps one for the rest of the match. There are **18** to find, such as **Raise the
+Fallen**, **Hold the Line**, **Death Grip**, **Smoke Bomb** and **Goblin Trade-In**.
+
+- **Combat** Orders are armed during planning and trigger on their own in your next
+  fight against another commander.
+- **Planning** Orders, like a free shop refresh or 2 XP, take effect right away.
+- Rivals can see whether you still hold an Order, but not which one until it's spent.
+
+Orders can be turned off for Solo in **Options** or for a private room in its
+settings. Ranked plays without them.
+
+### Ring of Trials
+
+In multiplayer, a knocked-out commander gets **15 seconds** to enter the **Ring of
+Trials** instead of leaving the match. Two fallen commanders duel **best of three** on
+a temporary board (25 gold, free rerolls, no items). The winner returns at the next
+planning phase with their old board, bench and items, and the lowest health of anyone
+still in (at most 50); the loser takes the lower placement. Each commander gets one
+chance per match, nobody enters once three or fewer players remain, and bots never
+enter. Room leaders can turn it off in the private room settings.
+
 ### PvE, loot and the carousel
 
 Fight Warcraft-inspired encounters in the Scourge Crypt, Scholomance and
-Naxxramas: Construct Wing. Slain monsters drop loot orbs containing gold,
-components or champions. The opening carousel and later shared drafts offer
+Naxxramas: Construct Wing. Slain monsters drop loot onto the board as chests:
+**bronze** for gold, **silver** for items and **gold** for champions. Walk your Hero
+over a chest, or let the round end, and it opens. The opening carousel and later shared drafts offer
 champions paired with item components, and every commander's Hero walks the same carousel.
 The opening carousel starts with a 5-second countdown to scout the offers, then everyone
 runs for a pick at once. Later carousels go in turns, and players with lower health pick first.
@@ -357,7 +400,7 @@ This is a design direction, not a promise of features or dates.
 | **Alternate modes** | Iron Man, Hardcore, Single Type and other experimental rulesets. |
 | **Modding** | A mod framework with separate modded matchmaking (never in Ranked). |
 | **Player experience** | Tutorials, more cosmetics, audio and animation polish, accessibility and UI refinement. |
-| **Updates** | Safe automatic updates and a signed installer. |
+| **Updates** | A code-signed installer. |
 
 ## Legal
 
